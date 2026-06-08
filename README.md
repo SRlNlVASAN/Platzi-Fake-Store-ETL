@@ -96,8 +96,3 @@ To comply with enterprise cloud data engineering practices and prevent data brea
 * Production credentials are bound to standard `.gitignore` blocklists to prevent unintended exposures during remote tracking pushes (`git push`).
 
 ```
-
-```
-
-
-give this as a markdown file with good formaiting, and explain this mini project
